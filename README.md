@@ -32,6 +32,8 @@
 - Redis
 - Microservices
 
+https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif
+
 🎯 Goal
 
 Become a Backend Engineer capable of designing and developing production-ready distributed systems.
@@ -138,7 +140,7 @@ React • Spring Boot • PostgreSQL • Judge0 • Monaco Editor
 
 <p align="center">
 
-<a href="YOUR_LEETCODE">
+<a href="https://leetcode.com/u/Jayesh_Vedu_Khairnar/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
@@ -146,7 +148,7 @@ React • Spring Boot • PostgreSQL • Judge0 • Monaco Editor
 <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.codechef.com/jayeshkh11">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
