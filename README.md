@@ -1,18 +1,183 @@
-# 💫 About Me:
- Hi 👋, I'm Jayesh Khairnar<br><br>💻 Third-year Computer Engineering Student from India<br><br>🚀 Passionate about Backend Development, and Building Scalable Applications.<br><br>### Currently Working On<br><br>🌱 Spring Boot & Hibernate<br>⚡ Data Structures & Algorithms<br>☁️ System Design & Backend Development<br><br>### Tech Stack<br><br>💻 Languages<br>Java • JavaScript • TypeScript • SQL<br><br>⚙️ Backend<br>Spring Boot • Hibernate • REST APIs • Node.js • Express.js<br><br>🎨 Frontend<br>React • Tailwind CSS • HTML • CSS<br><br>🛢️ Database<br>PostgreSQL • MySQL • MongoDB<br><br>🛠️ Tools<br>Git • GitHub • Maven • Docker • IntelliJ IDEA • VS Code<br><br>### Current Goal<br><br>🎯 Become a Backend Engineer capable of building production-ready distributed systems.<br><br>### Fun Fact<br><br>I enjoy solving DSA problems almost as much as building full-stack applications.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=220&section=header&text=Jayesh%20Khairnar&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jayesh-khairnar-325933293/)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jayukhairnar20@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Backend+Developer;Spring+Boot+Enthusiast;Java+Developer;Building+Scalable+Applications;Always+Learning+Something+New"/>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Jayesh2160&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Jayesh2160&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jayesh2160&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 👋 Hello, I'm Jayesh
+
+<img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+
+🎓 Third-Year Computer Engineering Student
+
+💻 Backend Developer passionate about building scalable applications.
+
+⚙️ Interested in
+
+- Backend Engineering
+- Distributed Systems
+- System Design
+- Cloud Technologies
+- Open Source
+
+🌱 Currently Learning
+
+- Spring Boot
+- Hibernate
+- Docker
+- Redis
+- Microservices
+
+🎯 Goal
+
+Become a Backend Engineer capable of designing and developing production-ready distributed systems.
+
+---
+
+# 🚀 Featured Projects
+
+### ♟️ Chaturang
+
+> Modern Chess Learning Platform
+
+**Tech**
+
+React • Spring Boot • PostgreSQL • Redis • RabbitMQ • WebSocket • Stockfish
+
+---
+
+### 🏆 RankQuest
+
+> Competitive Programming Platform
+
+**Tech**
+
+React • Spring Boot • PostgreSQL • Judge0 • Monaco Editor
+
+---
+
+# ⚡ Tech Stack
+
+## Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css"/>
+</p>
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite"/>
+</p>
+
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven"/>
+</p>
+
+## Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis"/>
+</p>
+
+## Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman"/>
+</p>
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Jayesh2160&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayesh2160&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Jayesh2160&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jayesh2160&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Jayesh2160&theme=algolia&no-frame=true&margin-w=10"/>
+
+</p>
+
+---
+
+# 💻 Coding Profiles
+
+<p align="center">
+
+<a href="YOUR_LEETCODE">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="YOUR_CODECHEF">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
+
+---
+
+# 🎯 2026 Goals
+
+✅ Master Spring Boot
+
+✅ Learn Distributed Systems
+
+✅ Contribute to Open Source
+
+✅ Solve 500+ DSA Problems
+
+✅ Deploy Production Projects
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=Jayesh2160&style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ "First solve the problem, then write the code."
+
+</div>
