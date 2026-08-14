@@ -12,7 +12,7 @@
 
 <img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
-🎓 Third-Year Computer Engineering Student
+🎓 Final-Year Computer Engineering Student
 
 💻 Backend Developer passionate about building scalable applications.
 
